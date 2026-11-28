@@ -1,0 +1,14 @@
+# Private settings (Wi-Fi password)
+firmware/health_monitor_esp32/config.h
+
+# Build outputs
+build/
+*.bin
+*.elf
+test/test_vitals
+test/*.exe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
